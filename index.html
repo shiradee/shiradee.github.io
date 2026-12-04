@@ -427,7 +427,9 @@
   .early-head { margin-bottom: 32px; }
   .early-intro { margin-top: 8px; color: #666; }
   .early-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-  .exp-grid { grid-template-columns: repeat(2, 1fr); }
+  .exp-grid { grid-template-columns: repeat(3, 1fr); }
+  .exp-code { margin: 4px 0 16px; font-size: .85rem; color: var(--mid); }
+  @media (max-width: 1000px) { .exp-grid { grid-template-columns: repeat(2, 1fr); } }
   .exp-grid .exp-feature { grid-column: 1 / -1; }
   .exp-feature .early-desc { max-width: 760px; }
   .early-card { background: var(--white); border: 1px solid var(--rule); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
@@ -464,7 +466,7 @@
   .case-study:last-child { margin-bottom: 0; }
   .case-role { margin-top: 10px; font-size: 13px; line-height: 1.45; color: var(--mid); }
   .case-role span { display: block; font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--accent-2); margin-bottom: 2px; }
-  .exp-live { display: inline-block; margin: 12px 0 0 20px; font-size: .85rem; font-weight: 600; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+  .exp-live { display: table; margin: 12px 0 0; font-size: .85rem; font-weight: 600; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
   .case-footer {
     margin-top: 0;
     display: grid;
@@ -1849,6 +1851,16 @@
           <ul class="case-tags" aria-label="Topics"><li class="case-tag">Product strategy</li><li class="case-tag">AI content</li><li class="case-tag">Research</li><li class="case-tag">Design systems</li></ul>
           <a href="sosmoov.html" target="_blank" rel="noopener" class="case-link">Read the case study &#8594;</a>
           <a href="https://sosmoov.com" target="_blank" rel="noopener noreferrer" class="exp-live">Visit sosmoov.com &#8599;</a>
+        </div>
+      </article>
+      <article class="early-card">
+        <div class="early-body">
+          <p class="case-company">Working app · In private testing</p>
+          <h3 class="early-title">Plotosaurus: an AI date planner for San Diego</h3>
+          <p class="early-desc">One person sets the plan. Their date answers a few quick questions from a link, no account needed. Plotosaurus suggests dates that fit both: budget, vibe, access needs, even stay-in nights. Optional prompts and games for the couple add a layer of playfulness.</p>
+          <ul class="case-tags" aria-label="Topics"><li class="case-tag">AI product</li><li class="case-tag">Consumer</li></ul>
+          <p class="exp-code">Invite code: <b>Hotdate</b></p>
+          <a href="https://plotosaur.us" target="_blank" rel="noopener noreferrer" class="case-link">Try Plotosaurus &#8599;</a>
         </div>
       </article>
       <article class="early-card">
