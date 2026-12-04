@@ -87,21 +87,21 @@ form button{width:46px;height:46px;border-radius:50%;border:0;background:var(--b
   <div class="app" role="application" aria-label="Karen floor assistant">
     <header>
       <div class="av" aria-hidden="true">K</div>
-      <div><b>Karen</b><span>Floor assistant · Likee store</span></div>
+      <div><b>Karen</b><span>Floor assistant · Likey store</span></div>
       <span class="demo">Demo data</span>
     </header>
     <div class="log" id="log" aria-live="polite">
       <div class="starters" id="starters">
         <p>Try something an associate would say on the floor:</p>
         <div class="chips">
-          <button class="chip" data-say="Customer wants Blootik in a 10, I don't see any on the wall">Blootik in a 10?</button>
-          <button class="chip" data-say="Customer wants GrayDays in an 8">GrayDay in an 8?</button>
-          <button class="chip" data-say="Runner wears a 9 in most brands. What size Blootik?">What size Blootik?</button>
-          <button class="chip" data-say="Lady wants to return GrayDays, no receipt, wants cash back">No-receipt return</button>
-          <button class="chip" data-say="Customer is showing me a lower price for the Sinnimon on their phone">Price match</button>
+          <button class="chip" data-say="Customer wants Bluetic in a 10, I don't see any on the wall">Bluetic 10 in stock?</button>
+          <button class="chip" data-say="Customer wants Grey Days in an 8">Grey Day 8 in stock?</button>
+          <button class="chip" data-say="Runner wears a wide 9 in most brands. What size Bluetic should they try?">Bluetic fit for a wide 9?</button>
+          <button class="chip" data-say="Lady wants to return Grey Days, no receipt, wants cash back">No-receipt return</button>
+          <button class="chip" data-say="Customer is showing me a lower price for the Sinimin on their phone">Price match</button>
           <button class="chip" data-say="Customer is asking if we're hiring">Are we hiring?</button>
-          <button class="chip" data-say="Someone just put a Blootik box in their backpack">Possible theft</button>
-          <button class="chip" data-say="How much is the Sinnimon today?">Sinnimon price</button>
+          <button class="chip" data-say="Someone just put a Bluetic box in their backpack">Possible theft</button>
+          <button class="chip" data-say="How much is the Sinimin today?">Sinimin price today</button>
         </div>
       </div>
     </div>
@@ -129,25 +129,25 @@ form button{width:46px;height:46px;border-radius:50%;border:0;background:var(--b
 const ENDPOINT = "https://karen-agent.vercel.app/api/karen";
 const SYSTEM_DATA = {
   note: "Demo store system. Today's prices and live stock for this store.",
-  prices: { GrayDay: 130, Blootik: 145, Sinnimon: 150 },
-  promotions: ["Blootik: $15 off today only (normally $160)"],
+  prices: { "Grey Day": 130, Bluetic: 145, Sinimin: 150 },
+  promotions: ["Bluetic: $15 off today only (normally $160)"],
   stock: {
-    GrayDay:  {"7":{floor:2,back:3},"8":{floor:0,back:0},"9":{floor:3,back:4},"10":{floor:1,back:2},"11":{floor:2,back:1}},
-    Blootik:  {"8":{floor:1,back:2},"9":{floor:0,back:3},"9.5":{floor:1,back:1},"10":{floor:0,back:2},"10.5":{floor:0,back:0},"11":{floor:2,back:1}},
-    Sinnimon: {"8":{floor:2,back:2},"9":{floor:0,back:1},"10":{floor:3,back:2},"11":{floor:1,back:0}}
+    "Grey Day": {"7":{floor:2,back:3},"8":{floor:0,back:0},"9":{floor:3,back:4},"10":{floor:1,back:2},"11":{floor:2,back:1}},
+    Bluetic:  {"8":{floor:1,back:2},"9":{floor:0,back:3},"9.5":{floor:1,back:1},"10":{floor:0,back:2},"10.5":{floor:0,back:0},"11":{floor:2,back:1}},
+    Sinimin: {"8":{floor:2,back:2},"9":{floor:0,back:1},"10":{floor:3,back:2},"11":{floor:1,back:0}}
   },
   otherStores: {
-    "GrayDay 8":   [{store:"Carlsbad", count:2, eta:"2 business days"}, {store:"La Jolla", count:1, eta:"3 business days"}],
-    "Blootik 10.5":[{store:"Carlsbad", count:2, eta:"2 business days"}],
-    "Blootik 10":  [{store:"Carlsbad", count:1, eta:"2 business days"}],
-    "Blootik 9":   [{store:"La Jolla", count:2, eta:"3 business days"}],
-    "Sinnimon 9":  [{store:"Carlsbad", count:3, eta:"2 business days"}],
-    "Sinnimon 11": [{store:"La Jolla", count:1, eta:"3 business days"}]
+    "Grey Day 8":   [{store:"Carlsbad", count:2, eta:"2 business days"}, {store:"La Jolla", count:1, eta:"3 business days"}],
+    "Bluetic 10.5":[{store:"Carlsbad", count:2, eta:"2 business days"}],
+    "Bluetic 10":  [{store:"Carlsbad", count:1, eta:"2 business days"}],
+    "Bluetic 9":   [{store:"La Jolla", count:2, eta:"3 business days"}],
+    "Sinimin 9":  [{store:"Carlsbad", count:3, eta:"2 business days"}],
+    "Sinimin 11": [{store:"La Jolla", count:1, eta:"3 business days"}]
   },
   careers: {
-    source: "Likee careers site, openings at this store",
-    store: "Likee Encinitas #214",
-    applyUrl: "https://careers.likee.example/store-214",
+    source: "Likey careers site, openings at this store",
+    store: "Likey Encinitas #214",
+    applyUrl: "https://careers.likey.example/store-214",
     openings: [
       {title:"Sales Associate", type:"Part-time", note:"Weekends required"},
       {title:"Stock Lead", type:"Full-time", note:"Early mornings"}
@@ -246,12 +246,12 @@ function renderUI(c){
     const qr=el("div",{style:"display:none;flex-direction:column;align-items:center;gap:6px;background:#fff;color:#111;border:1px dashed #999;border-radius:8px;padding:12px;font-family:ui-monospace,Menlo,monospace;font-size:12px"});
     const go=btn("Print QR on receipt","primary",()=>{
       go.disabled=true; qr.style.display="flex";
-      qr.append(el("div",{},"LIKEE · WE’RE HIRING"));
-      const box=el("div",{role:"img","aria-label":"QR code linking to the Likee job application"}); qr.append(box, el("div",{},"Scan to apply"));
+      qr.append(el("div",{},"LIKEY · WE’RE HIRING"));
+      const box=el("div",{role:"img","aria-label":"QR code linking to the Likey job application"}); qr.append(box, el("div",{},"Scan to apply"));
       try{ new QRCode(box,{text:J.applyUrl,width:120,height:120}); }catch{ box.textContent=J.applyUrl; }
       sys("QR code added to the receipt · demo"); scroll();
     });
-    card.append(go, qr, el("div",{class:"note"},"From the Likee careers site · demo data"));
+    card.append(go, qr, el("div",{class:"note"},"From the Likey careers site · demo data"));
     return card;
   }
   if(c.type==="escalate"){
