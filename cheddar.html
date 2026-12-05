@@ -95,7 +95,7 @@ ol.steps{margin:0;padding-left:20px}ol.steps li{margin:2px 0}
   <div class="app" role="application" aria-label="Cheddar teller assistant">
     <header>
       <div class="av" aria-hidden="true">C</div>
-      <div><b>Cheddar</b><span>Teller assist · Bokubux Banc</span></div>
+      <div><b>Cheddar</b><span>Teller assist</span></div>
       <span class="demo">Demo data</span>
     </header>
     <div class="log" id="log" aria-live="polite">
@@ -130,7 +130,7 @@ ol.steps{margin:0;padding-left:20px}ol.steps li{margin:2px 0}
 </div>
 <script>
 const ENDPOINT = "https://karen-agent.vercel.app/api/cheddar";
-const DATA = {"note": "Demo branch system for Bokubux Banc Encinitas.", "branch": "Bokubux Banc Encinitas", "onCallManager": "Dana Ruiz", "ctrDeadline": "5:00 PM today", "advisors": [{"name": "Priya Shah", "next": "Today, 2:30 PM"}, {"name": "Marcus Lee", "next": "Tomorrow, 10:00 AM"}], "products": [{"name": "Everyday Checking", "benefit": "No monthly fee with direct deposit", "signup": "New Account Form, about 10 minutes"}, {"name": "Savings Plus", "benefit": "Automatic transfers from checking to build savings", "signup": "New Account Form, about 10 minutes"}, {"name": "Bokubux Rewards Card", "benefit": "Cash back on everyday purchases", "signup": "Apply online or at the branch, about 5 minutes"}], "links": ["FIS core", "CTR form", "SAR form", "Escalate", "Find an advisor", "compliance support", "Notify on-call BM", "New Account Form", "Private room"]};
+const DATA = {"note": "Demo branch system for the Encinitas branch.", "branch": "Encinitas branch", "onCallManager": "Dana Ruiz", "ctrDeadline": "5:00 PM today", "advisors": [{"name": "Priya Shah", "next": "Today, 2:30 PM"}, {"name": "Marcus Lee", "next": "Tomorrow, 10:00 AM"}], "products": [{"name": "Everyday Checking", "benefit": "No monthly fee with direct deposit", "signup": "New Account Form, about 10 minutes"}, {"name": "Savings Plus", "benefit": "Automatic transfers from checking to build savings", "signup": "New Account Form, about 10 minutes"}, {"name": "Rewards Card", "benefit": "Cash back on everyday purchases", "signup": "Apply online or at the branch, about 5 minutes"}], "links": ["FIS core", "CTR form", "SAR form", "Escalate", "Find an advisor", "compliance support", "Notify on-call BM", "New Account Form", "Private room"]};
 const TAGCLS={"COMPLIANCE NOTE":"T-COMP","ESCALATE":"T-ESC","POLICY":"T-POL","DE-ESCALATE":"T-DEESC","CLEAR":"T-CLEAR","FRAUD ALERT":"T-FRAUD"};
 const $=id=>document.getElementById(id);
 const log=$("log");
