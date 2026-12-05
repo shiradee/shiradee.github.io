@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sosmoov · Shira Kates</title>
-<meta name="description" content="Case study: how Shira Kates cut a seven-module coaching platform to one loop, a content intelligence layer that turns themes across sessions into posts without ever exposing a client.">
+<meta name="description" content="Case study: Sosmoov, an AI content partner that turns a coach&#39;s everyday insights into posts and video scripts in their own voice.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -179,6 +179,11 @@
     .cut, .tiers, .artifacts { margin-left: 0; grid-template-columns: 1fr; }
     .live { margin-left: 0; }
   }
+  .end-note { font-size: 1.3rem; font-weight: 300; color: var(--near-black); margin: 0 0 16px; }
+  .end-links { list-style: none; display: grid; gap: 10px; max-width: 760px; }
+  .end-links a { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 20px; border: 1px solid var(--rule); border-radius: 12px; text-decoration: none; color: var(--near-black); font-weight: 500; }
+  .end-links a:hover { border-color: var(--accent); color: var(--accent); }
+  .end-links a.home { background: var(--accent); color: #fff; border-color: var(--accent); justify-content: center; }
 </style>
 </head>
 <body>
@@ -190,23 +195,23 @@
 
 <header class="hero">
   <div class="wrap">
-    <p class="eyebrow">Case study &middot; Independent product &middot; 2026</p>
+    <p class="eyebrow">Case study &middot; Independent product design &middot; 2026</p>
     <h1>Sosmoov: content from the practice, not the person</h1>
-    <p class="dek">Nobody went into practice to become an influencer. Sosmoov listens across a coach&rsquo;s sessions, finds the themes that recur across clients, and drafts posts in the coach&rsquo;s own voice, without ever exposing a client. The coach approves and publishes.</p>
+    <p class="dek">Nobody goes into private practice to become an influencer. Sosmoov observes a coach&rsquo;s business to find content and ideas worth sharing, drafts posts and video scripts in the coach&rsquo;s own voice, and the coach approves and publishes.</p>
     <ul class="pills" aria-label="Topics">
-      <li>Product strategy</li><li>AI content</li><li>Research</li><li>Trust &amp; privacy</li><li>Design systems</li><li>Prototyping</li>
+      <li>Product strategy</li><li>AI content</li><li>Research</li><li>Trust &amp; privacy</li><li>Voice design</li><li>Prototyping</li>
     </ul>
     <dl class="facts">
-      <div><dt>My role</dt><dd>Founder: research, strategy, product and visual design, prototype</dd></div>
+      <div><dt>My role</dt><dd>Founder: research, strategy, product and visual design, content, prototype</dd></div>
       <div><dt>Team</dt><dd>Solo</dd></div>
-      <div><dt>What I did</dt><dd>Secondary research, competitive audit, interviews, brand and design system, PRD, two prototypes</dd></div>
+      <div><dt>What I did</dt><dd>Secondary research, competitive audit, interviews, brand, PRD, 2 prototypes</dd></div>
       <div><dt>Status</dt><dd>Live prototype at <a href="https://sosmoov.com" target="_blank" rel="noopener" style="color:#fff">sosmoov.com</a></dd></div>
     </dl>
   </div>
 </header>
 
 <div class="stats" role="list">
-  <div class="stat" role="listitem"><b>6%</b><span>of coaches use AI tools, while 54% call better technology a priority</span></div>
+  <div class="stat" role="listitem"><b>19%</b><span>of coaches invested in new technology such as AI in the past year (ICF, 2025)</span></div>
   <div class="stat" role="listitem"><b>5 of 5</b><span>practitioners I interviewed hated dealing with social posts</span></div>
   <div class="stat" role="listitem"><b>7 &rarr; 3</b><span>modules, cut to the one loop that grows a practice</span></div>
 </div>
@@ -215,13 +220,13 @@
 
 <section class="chapter" aria-labelledby="c1">
   <div class="wrap">
-    <div class="chapter-head"><div class="num">01</div><div><h2 id="c1">The 11pm problem</h2><p class="kicker">The opportunity</p></div></div>
+    <div class="chapter-head"><div class="num">01</div><div><h2 id="c1">The influencer problem</h2><p class="kicker">The opportunity</p></div></div>
     <div class="body">
-      <p>I started as the user. Running my own coaching practice, I was losing hours to the operational drag around the coaching itself, and the work I avoided most was marketing.</p>
-      <p>That turned out to be the pattern. A practice doesn&rsquo;t grow without a voice in the market, so marketing gets done badly at 11pm, or not at all. Either way it costs practitioners clients they would have been good for.</p>
-      <p>Meanwhile the material is already there. <strong>In one week a practitioner hears the same theme from four different clients</strong>, and never gets to reflect it back to their network.</p>
+      <p>My community is the user. Many of my friends are coaches and consultants. I heard them complain about losing hours to operational drag, and the work they found most daunting was marketing.</p>
+      <p>That turned out to be a widespread pattern. A practice doesn&rsquo;t grow without a voice in the market, so they reluctantly attempt social influence or they hide. Either way it costs practitioners clients and networking opportunities.</p>
+      <p>Meanwhile the material is already there. <strong>In one week a practitioner has an aha moment, hears the same question from 4 clients, and reads an article worth responding to.</strong> None of it gets shared.</p>
     </div>
-    <blockquote class="pull">Nobody went into practice to become an influencer. But the content they struggle to write is already sitting inside their sessions.</blockquote>
+    <blockquote class="pull">Nobody went into private practice to become an influencer. But the content they struggle to write is already sitting in their inboxes, notes, and transcripts.</blockquote>
   </div>
 </section>
 
@@ -229,30 +234,30 @@
   <div class="wrap">
     <div class="chapter-head"><div class="num">02</div><div><h2 id="c2">Checking the hunch</h2><p class="kicker">Secondary research &amp; competitive landscape</p></div></div>
     <div class="body">
-      <p>Before building anything, I checked whether my pain was a market. Coaches were lagging on AI and knew it. Burnout data showed the admin load was real, and a cost comparison against hiring a virtual assistant showed what practitioners were already willing to pay to get time back.</p>
+      <p>Before building anything, I checked the market need. Coaches were lagging on AI and knew it. The admin load was real and causing burnout, and a cost comparison against hiring a virtual assistant showed what practitioners were willing to pay to get their social presence locked in and their time back.</p>
     </div>
     <div class="evidence">
-      <div class="ev"><b>6%</b><p>of coaches use AI tools today</p></div>
-      <div class="ev"><b>54%</b><p>say better technology is a priority for their practice</p></div>
+      <div class="ev"><b>19%</b><p>of coaches invested in new technology such as AI in the past year</p><small>ICF Global Coaching Study, 2025</small></div>
+      <div class="ev"><b>54%</b><p>say better technology is a priority for meeting future client demand</p><small>ICF Global Coaching Study, 2025</small></div>
       <div class="ev"><b>92%</b><p>of independent consultants name sales or marketing as their main struggle</p><small>Consulting Success, 2024 (n=50,000+)</small></div>
     </div>
     <div class="body" style="margin-top:28px">
-      <p>Then I mapped eight platforms in three tiers, each studied for a different reason:</p>
+      <p>Then I mapped 8 platforms in 3 tiers, each studied for a different reason:</p>
     </div>
     <div class="tiers">
       <div><b>Displace</b><p>Paperbell, CoachAccountable, Practice</p><small>The all-in-one practice tools a new product would compete with.</small></div>
       <div><b>Experience as a client</b><p>Strawberry.me, BetterUp</p><small>Coaching platforms, seen from the client&rsquo;s side.</small></div>
-      <div><b>Audit my own stack</b><p>Fathom, Calendly, Notion</p><small>What I actually used to run my practice, and where it fell short.</small></div>
+      <div><b>Audit a common stack</b><p>Fathom, Calendly, Notion</p><small>What is actually used to run a real practice, and where it fell short.</small></div>
     </div>
   </div>
 </section>
 
 <section class="chapter" aria-labelledby="c3">
   <div class="wrap">
-    <div class="chapter-head"><div class="num">03</div><div><h2 id="c3">Voice before function</h2><p class="kicker">Brand &amp; design system</p></div></div>
+    <div class="chapter-head"><div class="num">03</div><div><h2 id="c3">A voice that gets out of the way</h2><p class="kicker">Brand</p></div></div>
     <div class="body">
-      <p>I built the brand and a first design system before I had talked to a single coach. That&rsquo;s out of the conventional order, and I&rsquo;ll own it as a working style: <strong>I think in voice before function.</strong> Knowing how a product should sound tells me a lot about what it should and shouldn&rsquo;t do.</p>
-      <p>It also had a cost, which comes up in chapter 08: the first visual system didn&rsquo;t survive contact with the finished product.</p>
+      <p>Sosmoov&rsquo;s whole job is to sound like someone else. So its own voice had to be quiet: warm, plain, and never the star.</p>
+      <p>I defined that voice early, because it decides what the product says and what it never says. No hype, no jargon, and no posts that sound like a template.</p>
     </div>
   </div>
 </section>
@@ -261,14 +266,16 @@
   <div class="wrap">
     <div class="chapter-head"><div class="num">04</div><div><h2 id="c4">What practitioners told me</h2><p class="kicker">Interviews</p></div></div>
     <div class="body">
-      <p>I interviewed <strong>five practitioners, coaches and consultants</strong>, with a 30-minute guide: how their week really goes, what they avoid, the tools they pay for, how they feel about AI, then a reaction to the first prototype. These interviews are what narrowed the scope.</p>
+      <p>I interviewed <strong>5 practitioners (coaches and consultants)</strong> for 30&ndash;45 minutes each. We covered how their week really goes, what they avoid, the tools they pay for, how they feel about AI, and the first prototype. These interviews narrowed the scope.</p>
     </div>
-    <div class="evidence">
+    <div class="evidence" style="grid-template-columns:repeat(2,minmax(0,1fr))">
       <div class="ev"><b>5 of 5</b><p>hated dealing with social posts. Every single one.</p></div>
       <div class="ev"><b>Guidance</b><p>They wanted to know what to post, and to get feedback on how to grow their practice.</p></div>
       <div class="ev"><b>Legit or nothing</b><p>They&rsquo;d use AI only if it could really step in for them and still sound like them.</p></div>
+      <div class="ev"><b>Video builds trust</b><p>Clients come from referrals or find a practitioner online, and they don&rsquo;t book until they&rsquo;ve seen them on video.</p></div>
     </div>
     <div class="body" style="margin-top:28px">
+      <p>Seeing someone tells a prospective client whether they&rsquo;re a good fit, in a way words and even reviews can&rsquo;t.</p>
       <p>Just as telling was what nobody raised. Scheduling and payments were things they had already solved. They managed. Marketing was the work they dreaded and least knew how to do.</p>
     </div>
   </div>
@@ -278,11 +285,12 @@
   <div class="wrap">
     <div class="chapter-head"><div class="num">05</div><div><h2 id="c5">Seven modules, one loop</h2><p class="kicker">The scope decision</p></div></div>
     <div class="body">
-      <p>After the PRD, my first prototype was the full platform: seven modules covering a practitioner&rsquo;s whole day. Then I held every module to one test.</p>
+      <p>After the PRD, my first prototype was the full platform: seven modules covering a practitioner&rsquo;s whole day. Every module was then evaluated with coaches through a growth lens.</p>
     </div>
-    <blockquote class="pull">Does this grow the practice, or does it only make the admin tidier?</blockquote>
+    <blockquote class="pull">Does this grow the practice, or does it only help admin?</blockquote>
     <div class="body">
-      <p>Six of the seven were tidier admin. Building them would have meant competing with Paperbell and CoachAccountable on feature count, against tools that already handle scheduling and invoicing well. The research decided which one survived, not me. What was left I call the <strong>MVL, the most valuable loop</strong>: sessions are heard, themes surface across clients, and posts get written in the practitioner&rsquo;s voice.</p>
+      <p>6 of the 7 modules leaned admin. Building them would have meant competing with Paperbell and CoachAccountable on feature count, against tools that already handle scheduling and invoicing well. The research decided the core need.</p>
+      <p>What&rsquo;s left is the <strong>MVL, the most valuable loop</strong>: capture an insight, shape it into a post or video script, and publish.</p>
     </div>
     <div class="cut">
       <div>
@@ -291,7 +299,7 @@
           <li>Morning briefing by SMS</li>
           <li>Session prep from transcripts</li>
           <li>A pane of glass per client</li>
-          <li>ICF competency tracking</li>
+          <li>Optional ICF competency tracking</li>
           <li>Between-session client assistant</li>
           <li>Assignment tracking</li>
           <li>Firm tier and white label</li>
@@ -301,8 +309,8 @@
         <h3>Kept</h3>
         <ul>
           <li>Overview<span>The day at a glance, with what&rsquo;s been drafted.</span></li>
-          <li>Content, with voice training<span>Drafts to approve, in the practitioner&rsquo;s own voice.</span></li>
-          <li>Insights<span>Which themes recur, which posts bring discovery calls, and what clients say landed.</span></li>
+          <li>Content<span>Posts and video scripts to approve, in the practitioner&rsquo;s voice.</span></li>
+          <li>Insights<span>What&rsquo;s resonating, and which posts bring discovery calls.</span></li>
         </ul>
       </div>
     </div>
@@ -315,115 +323,152 @@
 
 <section class="chapter" aria-labelledby="c6">
   <div class="wrap">
-    <div class="chapter-head"><div class="num">06</div><div><h2 id="c6">Themes, never clients</h2><p class="kicker">The confidentiality constraint</p></div></div>
+    <div class="chapter-head"><div class="num">06</div><div><h2 id="c6">Insights come from everywhere</h2><p class="kicker">Sources</p></div></div>
     <div class="body">
-      <p>The hardest problem came with the loop. Coaching agreements permit session content only in anonymized, non-identifying form, and not for marketing. A product that turns sessions into posts has to be built around that line, not patched to respect it.</p>
-      <p>So the system <strong>surfaces themes across clients and never a client</strong>. A theme needs three clients before it can be written about. A draft can&rsquo;t be scheduled until four checks pass: no client named, no session quoted, the theme comes from enough clients, and no employer or role is mentioned.</p>
+      <p>A good post starts with something the practitioner noticed. That can happen anywhere, so Sosmoov listens in several places:</p>
     </div>
-    <figure>
-      <img src="images/sosmoov-content.jpg" alt="Content screen: a list of drafts beside the open draft, a voice match panel and a Cleared to publish panel with four passed checks" loading="lazy">
-      <figcaption>The clearance panel sits beside every draft. Nothing reaches the schedule until all four checks pass.</figcaption>
-    </figure>
-    <figure>
-      <img src="images/sosmoov-themes.jpg" alt="Insights, Themes: themes counted across clients with a fourth theme held below the three-client threshold" loading="lazy">
-      <figcaption>Themes are counted across clients, never per client. One raised by only two clients stays below the line and can&rsquo;t be used for content yet.</figcaption>
-    </figure>
+    <ol class="steps">
+      <li><div><b>Insight log</b><span>A few lines whenever something clicks, like an aha moment or something that happened that day.</span></div></li>
+      <li><div><b>Client sessions</b><span>As anonymous themes only.</span></div></li>
+      <li><div><b>Email and newsletters</b><span>The ones they already get.</span></div></li>
+      <li><div><b>Articles and classes</b><span>What they&rsquo;re reading, and notes from classes.</span></div></li>
+    </ol>
+    <div class="body" style="margin-top:24px">
+      <p>Practitioners can tell Sosmoov which source they trust most. Otherwise every source starts equal, and the ones that lead to approved posts rise to the top.</p>
+      <p>When a note is thin, Sosmoov asks 1 or 2 quick questions instead of guessing.</p>
+    </div>
   </div>
 </section>
 
 <section class="chapter" aria-labelledby="c7">
   <div class="wrap">
-    <div class="chapter-head"><div class="num">07</div><div><h2 id="c7">Trust you can check</h2><p class="kicker">Design decisions</p></div></div>
-    <ol class="steps">
-      <li><div><b>Provenance from the claim, not the navigation</b><span>The record of what was read sits under Account, but you reach it from the claim itself: &ldquo;what fed this&rdquo; on a theme, &ldquo;see the 4 sessions&rdquo; on a draft&rsquo;s clearance panel. Trust needs to be verifiable, not prominent.</span></div></li>
-      <li><div><b>No named assistant</b><span>v1 had a named assistant with an avatar. On an intelligence product a mascot reads as decoration, so v2 has no name and no face, just a sparkle marking AI output.</span></div></li>
-      <li><div><b>Voice training as a ritual, not a settings page</b><span>The voice profile lives in Content, but the training prompt comes to you right after a session, while your voice is warm. Two minutes, with a streak. Duolingo logic.</span></div></li>
-      <li><div><b>The list never disappears</b><span>Drafts open beside the list rather than in a separate editor, so reviewing three drafts doesn&rsquo;t mean losing your place three times.</span></div></li>
-      <li><div><b>Measured in discovery calls, not impressions</b><span>Insights reports discovery calls per post, because reach isn&rsquo;t the goal. Clients are.</span></div></li>
-    </ol>
-    <figure>
-      <img src="images/sosmoov-sessions.jpg" alt="Account, Sessions: the record of what was read in each session, which theme labels were kept and what was discarded before storage" loading="lazy">
-      <figcaption>The record of what was read: theme labels kept, and what was discarded before storage, like names, employers and verbatim quotes.</figcaption>
-    </figure>
-    <div class="pair">
-      <figure>
-        <img src="images/sosmoov-voice.jpg" alt="Content, Voice: what the voice model learned from, the current voice profile, and a two-minute voice check-in" loading="lazy">
-        <figcaption>Voice training: a two-minute check-in after a session, and a profile the practitioner can correct.</figcaption>
-      </figure>
-      <figure>
-        <img src="images/sosmoov-performance.jpg" alt="Insights, Performance: discovery calls, new clients and posts published, with calls per post by theme" loading="lazy">
-        <figcaption>Performance in discovery calls per post, broken down by theme.</figcaption>
-      </figure>
+    <div class="chapter-head"><div class="num">07</div><div><h2 id="c7">Client sessions, safely</h2><p class="kicker">Confidentiality</p></div></div>
+    <div class="body">
+      <p>Sessions are the richest source, and the riskiest. Coaching agreements allow session content only in anonymous, non-identifying form.</p>
+      <p>So Sosmoov never writes about a client. It writes about a pattern, and only after it shows up across several clients.</p>
+      <p>Every draft passes 4 checks before scheduling: no client named, no session quoted, enough clients behind the theme, and no employer or role.</p>
     </div>
+    <figure>
+      <img src="images/sosmoov-content.jpg" alt="Content screen: a list of drafts beside the open draft, a voice-match panel and a Cleared to publish panel with four passed checks" loading="lazy">
+      <figcaption>The clearance panel reviews every draft. Nothing reaches the schedule until all 4 checks pass.</figcaption>
+    </figure>
   </div>
 </section>
 
 <section class="chapter" aria-labelledby="c8">
   <div class="wrap">
-    <div class="chapter-head"><div class="num">08</div><div><h2 id="c8">A system that doesn&rsquo;t look generated</h2><p class="kicker">Design system, v1 to v2</p></div></div>
+    <div class="chapter-head"><div class="num">08</div><div><h2 id="c8">Scripts, not just posts</h2><p class="kicker">Video</p></div></div>
     <div class="body">
-      <p>v1 used Fredoka One and Nunito, and it read as AI-generated: friendly, rounded and interchangeable with a hundred other tools. For a product whose whole promise is sounding like a real person, that was the wrong first impression. So v2, the MVP, was rebuilt on a new system.</p>
-      <p>I used Material 3 as a reference: <strong>Roboto Flex</strong> for UI, <strong>Roboto Serif</strong> for editorial moments, and Material Symbols Rounded at weight 300. One primary indigo-violet, warm neutrals, and tonal surfaces instead of hairline borders. One warm brass accent is <strong>reserved exclusively for AI-generated output</strong>, so you can always tell what the system wrote.</p>
-    </div>
-    <div class="pair">
-      <figure>
-        <span class="tag team">v1</span>
-        <img src="images/sosmoov-v1.jpg" alt="Sosmoov v1: the full-platform Prep screen with a named assistant avatar, emoji navigation and rounded type" loading="lazy">
-        <figcaption>v1, the full platform: a named assistant with an avatar, and type that read as generated.</figcaption>
-      </figure>
-      <figure>
-        <span class="tag me">v2</span>
-        <img src="images/sosmoov-overview.jpg" alt="Sosmoov v2 Overview: today's sessions, a drafted post marked in brass, a voice check-in and three practice numbers" loading="lazy">
-        <figcaption>v2, the MVP: tonal surfaces, a serif for editorial moments, and brass only where the AI wrote something.</figcaption>
-      </figure>
+      <p>Practitioners told me video is what turns a stranger into a client. So Sosmoov writes short scripts for Reels, Shorts, and other social video.</p>
+      <p>Each script is 3 minutes or less: a hook, one idea, and a close, in the practitioner&rsquo;s own words.</p>
+      <p>3 minutes is also the longest a Reel can be and still get recommended to people who don&rsquo;t follow you yet.</p>
     </div>
   </div>
 </section>
 
 <section class="chapter" aria-labelledby="c9">
   <div class="wrap">
-    <div class="chapter-head"><div class="num">09</div><div><h2 id="c9">Where it stands</h2><p class="kicker">Status &amp; artifacts</p></div></div>
+    <div class="chapter-head"><div class="num">09</div><div><h2 id="c9">Write once, post everywhere</h2><p class="kicker">What&rsquo;s next</p></div></div>
     <div class="body">
-      <p>The MVP prototype is live. It walks through the loop in seven screens and ends on the scope decision.</p>
+      <p>Next, I&rsquo;m exploring a publishing connector through a tool like Sprout Social, so one approved piece goes to every platform in the right format.</p>
+    </div>
+  </div>
+</section>
+
+<section class="chapter" aria-labelledby="c10">
+  <div class="wrap">
+    <div class="chapter-head"><div class="num">10</div><div><h2 id="c10">Trust you can check</h2><p class="kicker">Design decisions</p></div></div>
+    <ol class="steps">
+      <li><div><b>Every draft shows what fed it</b><span>A note, an article, or a theme from sessions: the source is one tap away. Trust needs to be verifiable, not prominent.</span></div></li>
+      <li><div><b>No named assistant</b><span>v1 had a named assistant with an avatar. On a business intelligence product a mascot can read as frivolous, so v2 has no name and no face, just a sparkle icon denoting AI.</span></div></li>
+      <li><div><b>Voice training as an iterative flow, not in settings</b><span>Sosmoov invites a 2-minute voice check-in right after a session, while users are primed. It&rsquo;s always optional: skip it, and Sosmoov learns from the drafts you approve and edit.</span></div></li>
+      <li><div><b>The list never disappears</b><span>Drafts open beside the list rather than in a separate editor, so reviewing 3 drafts doesn&rsquo;t mean losing your place 3 times.</span></div></li>
+      <li><div><b>Measured in clients, not likes</b><span>A discovery call is the free intro call where a prospect decides whether to hire a coach. Sosmoov tracks how many each post leads to.</span></div></li>
+    </ol>
+    <div class="pair">
+      <figure>
+        <img src="images/sosmoov-voice.jpg" alt="Content, Voice: what the voice model learned from, the current voice profile, and an optional two-minute voice check-in" loading="lazy">
+        <figcaption>Voice training: an optional 2-minute check-in after a session, and a profile the practitioner can edit.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/sosmoov-performance.jpg" alt="Insights, Performance: discovery calls, new clients and posts published, with discovery calls per post for each topic" loading="lazy">
+        <figcaption>Insights: which posts led to discovery calls.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="chapter" aria-labelledby="c11">
+  <div class="wrap">
+    <div class="chapter-head"><div class="num">11</div><div><h2 id="c11">Fast, clear, and credible</h2><p class="kicker">Visual design</p></div></div>
+    <div class="body">
+      <p>I set 3 visual goals: look credible to business owners, stay out of the content&rsquo;s way, and move fast.</p>
+      <p>v1 used rounded, playful type. Practitioners sell expertise, so I traded it for a calmer, more editorial look.</p>
+      <p>I built v2 on Material 3, a proven system, so my time went into the product instead of pixels. One rule stayed strict: <strong>a single warm accent marks anything the AI wrote</strong>, so practitioners always know what to check.</p>
+    </div>
+    <div class="pair">
+      <figure>
+        <span class="tag team">v1</span>
+        <img src="images/sosmoov-v1.jpg" alt="Sosmoov v1: the full-platform Prep screen with a named assistant avatar, emoji navigation and rounded type" loading="lazy">
+        <figcaption>v1: a named assistant and playful type.</figcaption>
+      </figure>
+      <figure>
+        <span class="tag me">v2</span>
+        <img src="images/sosmoov-overview.jpg" alt="Sosmoov v2 Overview: today&rsquo;s sessions, a drafted post, an optional voice check-in, and the 3 numbers that matter: themes this month, drafts waiting, and discovery calls" loading="lazy">
+        <figcaption>v2: calmer type, with the accent only where the AI wrote something.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="chapter" aria-labelledby="c12">
+  <div class="wrap">
+    <div class="chapter-head"><div class="num">12</div><div><h2 id="c12">Where it stands</h2><p class="kicker">Status &amp; artifacts</p></div></div>
+    <div class="body">
+      <p>The prototype is live at sosmoov.com, including the new voice onboarding.</p>
     </div>
     <a class="live" href="https://sosmoov.com" target="_blank" rel="noopener">Try the prototype at sosmoov.com &#8599;</a>
     <ul class="artifacts">
-            <li><a href="https://docs.google.com/document/d/1Z6Un-f78mT9F-fsZhKN2WSfG6NvGsthNJn3aK9LXfKA/view" target="_blank" rel="noopener">Interview guide &#8599;</a><small>The 30-minute practitioner interview, with a Calendly screener</small></li>
-      <li><a href="https://docs.google.com/document/d/19vZVaJSU471n2RiuMLj9sRS5yGAvahotHw5bOJtU-Vk/view" target="_blank" rel="noopener">Product brief &#8599;</a><small>The product requirements: problem, research, the full platform and the business model</small></li>
+      <li><a href="https://docs.google.com/document/d/1Z6Un-f78mT9F-fsZhKN2WSfG6NvGsthNJn3aK9LXfKA/view" target="_blank" rel="noopener">Interview guide &#8599;</a><small>The 30-minute practitioner interview, with a Calendly screener</small></li>
+      <li><a href="https://docs.google.com/document/d/19vZVaJSU471n2RiuMLj9sRS5yGAvahotHw5bOJtU-Vk/view" target="_blank" rel="noopener">Product brief &#8599;</a><small>The product requirements: problem, research, and the full platform</small></li>
       <li><span class="n">UX research document</span><small>Secondary research, with citations</small></li>
-      <li><span class="n">Competitive research log</span><small>Eight platforms in three tiers, interactive</small></li>
-      <li><span class="n">v1 design system &amp; component library</span><small>Documentation and React components</small></li>
+      <li><span class="n">Competitive research log</span><small>8 platforms in 3 tiers, interactive</small></li>
     </ul>
   </div>
 </section>
 
-<section class="learned" aria-labelledby="c10">
+<section class="learned" aria-labelledby="c13">
   <div class="wrap">
-    <div class="chapter-head"><div class="num">10</div><div><h2 id="c10" style="font-size:2rem;font-weight:400">What I learned</h2><p class="kicker" style="margin-top:6px;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600">Reflection</p></div></div>
+    <div class="chapter-head"><div class="num">13</div><div><h2 id="c13" style="font-size:2rem;font-weight:400">What I learned</h2><p class="kicker" style="margin-top:6px;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600">Reflection</p></div></div>
     <div class="cols">
       <div>
         <h3>What worked</h3>
         <ul>
-          <li>Holding every module to one blunt test. It made a hard cut feel obvious.</li>
-          <li>Treating confidentiality as the core design problem rather than a compliance step. It became the most defensible part of the product.</li>
-          <li>Being the user. I knew where the hours went before I asked anyone.</li>
+          <li>Scaling back the initial full-fledged vision using a business growth and competitive opportunity lens. It made the cuts obvious.</li>
+          <li>Treating voice as the core design problem. Social presence fails when posting is exhausting or doesn&rsquo;t sound like you.</li>
+          <li>Listening to my own community. I knew where the hours went before the first interview.</li>
         </ul>
       </div>
       <div>
         <h3>What I&rsquo;d do differently</h3>
         <ul>
-          <li>Apply the test sooner. I built the full seven-module prototype before cutting it to one loop, and most of that work could have been skipped.</li>
-          <li>Keep voice-first, but hold the visual system loosely until the scope is settled.</li>
-          <li>Talk to more people, and test whether practitioners will pay for the loop, not just say they want it.</li>
+          <li>Keep the big vision visible as a roadmap while the MVP stays small. Both matter, and they shouldn&rsquo;t compete.</li>
+          <li>Conduct more interviews, and test interest and price tolerance.</li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
-<div class="next">
+<div class="next end">
   <div class="wrap">
-    <a href="appsheet.html"><span><small>Next case study</small><span class="t">Building a Vision Inside the Ambiguity</span></span><span class="arr">&rarr;</span></a>
+    <p class="end-note">That&rsquo;s the last case study.</p>
+    <ul class="end-links">
+      <li><a href="appsheet.html">Building a vision inside the ambiguity <span class="arr">&rarr;</span></a></li>
+      <li><a href="agentic.html">The future of agentic democratization in the enterprise <span class="arr">&rarr;</span></a></li>
+      <li><a href="conversational.html">Strategic voice for trust and adoption <span class="arr">&rarr;</span></a></li>
+      <li><a href="/#work" class="home">Back to all work</a></li>
+    </ul>
   </div>
 </div>
 
