@@ -439,6 +439,13 @@
   .early-body .case-company { margin: 0; }
   .early-title { font-size: 1.15rem; font-weight: 400; line-height: 1.3; color: var(--near-black); }
   .early-desc { font-size: 0.88rem; line-height: 1.6; color: #555; }
+  .early-desc + .early-desc { margin-top: 8px; }
+  .early-desc b, .exp-try b { color: var(--near-black); font-weight: 600; }
+  .exp-try { font-size: 0.85rem; line-height: 1.55; color: var(--mid); margin: 12px 0 4px; }
+  .early-links { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 12px; }
+  .early-more { align-self: start; }
+  .early-links a { font-size: 0.9rem; line-height: 1.5; color: var(--near-black); text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 4px; }
+  .early-links a:hover { color: var(--accent); }
   .early-stat { font-size: 0.85rem; font-weight: 600; color: var(--accent); }
   .early-body .case-tags { margin-top: 4px; gap: 6px; }
   .early-body .case-link { align-self: flex-start; margin-top: auto; padding-top: 8px; }
@@ -1658,9 +1665,9 @@
   <!-- HERO -->
   <section aria-label="Introduction" class="hero">
     <div class="hero-left">
-      <h1 class="hero-name">AI/UX strategy <em>hands-on</em></h1>
+      <h1 class="hero-name">Staff AI and <em>Conversational UX</em> Designer</h1>
       <p class="hero-bio">
-        I design AI experiences people trust: the multimodal conversations, the content and the rules behind them. And I've led visionary teams that ship.
+        I design human-AI workflows people trust, including the prompts, guardrails, and review-and-revise loops that turn LLM output into reliable software.
       </p>
       <div class="hero-cta">
         <a href="#work" class="btn-secondary">See My Work</a>
@@ -1681,16 +1688,16 @@
       </div>
       <div class="hero-stats">
         <div class="stat">
-          <div class="stat-number">15+</div>
-          <div class="stat-label">Years Leading</div>
+          <div class="stat-number">1st</div>
+          <div class="stat-label">GenAI Feature Shipped from Google Cloud</div>
         </div>
         <div class="stat">
-          <div class="stat-number">40%+</div>
-          <div class="stat-label">YoY Growth</div>
+          <div class="stat-number">4x</div>
+          <div class="stat-label">AI Usage After Review-and-Revise Redesign</div>
         </div>
         <div class="stat">
-          <div class="stat-number">7</div>
-          <div class="stat-label">Hackathon Projects to Roadmap</div>
+          <div class="stat-number">2,000+</div>
+          <div class="stat-label">Active AI-Built Apps</div>
         </div>
         <div class="stat">
           <div class="stat-number">2x</div>
@@ -1704,9 +1711,9 @@
   <section aria-label="About Shira Kates" class="about" id="about">
     <div class="about-text reveal">
       <p class="about-eyebrow">About</p>
-      <h2 class="about-title">From ambiguity to vision, <em>shipped</em></h2>
+      <h2 class="about-title">Ambiguous AI problems, turned into <em>shipped workflows</em></h2>
       <div class="about-body">
-        <p>At Google, I built an agent vision that Google Cloud’s engineering and product VPs added to the future roadmap. At CivicActions, I won a $25M federal contract as design lead. Before that I led a UX team through Yahoo’s $640M acquisition of BrightRoll. And I ran my own design consultancy for a decade.</p>
+        <p>I work at the intersection of interaction design, conversational UX, and content strategy, turning messy LLM capabilities into predictable, human-in-the-loop products. At Google Cloud, I helped design the first shipped generative AI feature for AppSheet and authored the frontline agent vision added to the Cloud AI roadmap. Today, I prototype directly with Claude, Google AI Studio, and Figma Make to test agent guardrails, edge cases, and trust patterns before engineering writes production code.</p>
       </div>
       <a href="#resume" class="btn-primary">View Resume ↓</a>
     </div>
@@ -1785,8 +1792,8 @@
           <ul class="case-tags" aria-label="Topics"><li class="case-tag">Vision</li><li class="case-tag">AI agents</li><li class="case-tag">Research</li></ul>
         </div>
         <div class="case-content">
-          <h3 class="case-title" id="case2-title">The Future of Agentic Democratization in the Enterprise</h3>
-          <p class="case-summary">As AI agents began reshaping enterprise software, the entire industry was designing for knowledge workers and largely ignoring a billion-person global frontline workforce. I delved into the possibilities, formed a hypothesis, built the research case, and developed a framework for how agentic experiences need to evolve: from channel-specific chat to adaptive UI, from static to personalized, and the idea that was purely mine: from a clear creator/user boundary to democratized authoring, where workers shape their own tools through interaction rather than waiting for HQ to understand their needs and slowly respond. I pitched it to Google Cloud’s engineering and product VPs, who advocated for inclusion in the roadmap.</p>
+          <h3 class="case-title" id="case2-title">Adaptive agentic UX for 1B+ frontline workers</h3>
+          <p class="case-summary">Enterprise AI tools assume a desk, a keyboard, and a chat box. I developed an adaptive agent framework built for field and frontline contexts that shifts between voice, thin UI, and rich UI, and lets workers shape their own tools through natural interaction. Pitched to Cloud AI engineering and product VPs and added to the future roadmap.</p>
           <dl class="case-metrics">
             <div class="metric">
               <dt class="metric-label">Global frontline workers</dt>
@@ -1817,8 +1824,8 @@
           <ul class="case-tags" aria-label="Topics"><li class="case-tag">Conversational design</li><li class="case-tag">Content</li><li class="case-tag">AI agents</li></ul>
         </div>
         <div class="case-content">
-          <h3 class="case-title" id="case3-title">Strategic Voice for Trust and Adoption</h3>
-          <p class="case-summary">Interaction design is a conversation and AI brings both platform and brand conversations to life 24/7. I design the rules that promote user trust, control, enjoyment, and error recovery.</p>
+          <h3 class="case-title" id="case3-title">Designing AI voice, guardrails, and error recovery</h3>
+          <p class="case-summary">Defined conversational UX patterns, intent taxonomies, and trust principles across Google AppSheet and Course Hero’s AI homework assistant so users have clear controls to inspect, correct, and recover when an LLM misses the mark.</p>
           <dl class="case-metrics">
             <div class="metric">
               <dt class="metric-label">AI usage increase after adding &ldquo;review and revise&rdquo;</dt>
@@ -1847,7 +1854,9 @@
         <div class="early-body">
           <p class="case-company">Independent product · Live at sosmoov.com</p>
           <h3 class="early-title">Sosmoov: content from the practice, not the person</h3>
-          <p class="early-desc">A content intelligence and practice promotion layer for coaches and consultants. It surfaces thought leadership topics and themes from client calls and drafts posts and scripts in the coach’s own voice, without ever exposing a client. I cut a seven-module platform to one loop: the one that grows the practice while solving the biggest pain point.</p>
+          <p class="early-desc"><b>The problem:</b> Coaches and consultants need to market their practice, and most dread writing posts.</p>
+          <p class="early-desc"><b>What I built:</b> An AI content partner that turns their everyday insights into posts and video scripts in their own voice. Every draft passes 4 privacy checks, so no client is ever named or quoted.</p>
+          <p class="exp-try"><b>Try it:</b> Read the case study, or open the live prototype at sosmoov.com.</p>
           <p class="case-role"><span>My role</span>Founder: research, strategy, design, content, prototype</p>
           <ul class="case-tags" aria-label="Topics"><li class="case-tag">Product strategy</li><li class="case-tag">AI content</li><li class="case-tag">Research</li><li class="case-tag">Design systems</li></ul>
           <a href="sosmoov.html" target="_blank" rel="noopener" class="case-link">Read the case study &#8594;</a>
@@ -1859,9 +1868,11 @@
         <div class="early-body">
           <p class="case-company">Working app · In private testing</p>
           <h3 class="early-title">Plotosaurus: an AI date planner for San Diego</h3>
-          <p class="early-desc">One person sets the plan. Their date answers a few quick questions from a link, no account needed. Plotosaurus suggests dates that fit both: budget, vibe, access needs, even stay-in nights. Optional prompts and games for the couple add a layer of playfulness.</p>
-          <ul class="case-tags" aria-label="Topics"><li class="case-tag">AI product</li><li class="case-tag">Consumer</li></ul>
+          <p class="early-desc"><b>The problem:</b> Planning a date means guessing what the other person wants, and asking feels awkward.</p>
+          <p class="early-desc"><b>What I built:</b> One person sets the plan, and their date answers a few quick questions from a link, no account needed. Plotosaurus only suggests dates that fit both people’s answers: budget, vibe, and access needs.</p>
+          <p class="exp-try"><b>Try it:</b> Opens the live app in private testing. Sign up with this invite code:</p>
           <p class="exp-code">Invite code: <b>Hotdate</b></p>
+          <ul class="case-tags" aria-label="Topics"><li class="case-tag">AI product</li><li class="case-tag">Consumer</li></ul>
           <a href="https://plotosaur.us" target="_blank" rel="noopener noreferrer" class="case-link">Try Plotosaurus &#8599;</a>
         </div>
       </article>
@@ -1869,7 +1880,9 @@
         <div class="early-body">
           <p class="case-company">Working agent · Prototyped in Google AI Studio · Runs on Claude</p>
           <h3 class="early-title">Cheddar: an assistant for bank tellers</h3>
-          <p class="early-desc">A teller co-pilot that’s flexible and friendly but holds the line on compliance, like flagging cash deposits structured to avoid reporting. Color-coded response types give the teller context at-a-glance.</p>
+          <p class="early-desc"><b>The problem:</b> Tellers need fast answers mid-transaction, and a wrong answer on compliance is a legal risk.</p>
+          <p class="early-desc"><b>What I built:</b> A teller assistant with fixed compliance rules. It flags cash deposits structured to avoid reporting and stops the transaction on a failed ID. Color-coded tags show what kind of answer it is.</p>
+          <p class="exp-try"><b>Try it:</b> Opens a live demo with sample requests, like a $12,500 cash deposit. All data is fictional.</p>
           <ul class="case-tags" aria-label="Topics"><li class="case-tag">Conversational design</li><li class="case-tag">AI agents</li></ul>
           <a href="cheddar.html" target="_blank" rel="noopener noreferrer" class="case-link">Try Cheddar &#8599;</a>
         </div>
@@ -1878,7 +1891,9 @@
         <div class="early-body">
           <p class="case-company">Working agent · Prototyped in Google AI Studio · Runs on Claude</p>
           <h3 class="early-title">Karen: a co-pilot for retail associates</h3>
-          <p class="early-desc">Real-time help on the sales floor: product knowledge, six fixed rules for returns, pickup ID and loss prevention, and tagged responses that say when to check the system or call a manager. Tested against edge cases before release.</p>
+          <p class="early-desc"><b>The problem:</b> Store associates answer questions about stock, fit, and returns while a customer waits.</p>
+          <p class="early-desc"><b>What I built:</b> A floor assistant with 6 fixed rules for returns, pickup ID, and loss prevention. Stock comes from the store system, never a guess, and tags say when to call a manager.</p>
+          <p class="exp-try"><b>Try it:</b> Opens a live demo. Scan a sample shoe tag or ask about a return. All data is fictional.</p>
           <ul class="case-tags" aria-label="Topics"><li class="case-tag">Conversational design</li><li class="case-tag">AI agents</li></ul>
           <a href="karen.html" target="_blank" rel="noopener noreferrer" class="case-link">Try Karen &#8599;</a>
         </div>
@@ -1903,26 +1918,13 @@
           <a href="https://docs.google.com/presentation/d/1XROxNhQJMviUhiUEw3b2DTNggGGFB6EX1pCk9HMiCt4" target="_blank" rel="noopener noreferrer" class="case-link">View case study &#8594;</a>
         </div>
       </article>
-      <article class="early-card" id="early-2" data-tags="Leadership|Interaction patterns|Prototyping|User testing">
-        <div class="early-img"><img src="images/early-yahoo.jpg" alt="9 campaign setup prototype screens for the redesigned demand-side platform" class="case-img" loading="lazy"></div>
+      <article class="early-card early-more" id="early-more">
         <div class="early-body">
-          <p class="case-company">BrightRoll / Yahoo · 2015–2018</p>
-          <h3 class="early-title">Ad platform redesign through 2 acquisitions</h3>
-          <p class="early-desc">Built a mobile campaign app on the side that won Yahoo’s hackathon and led to a patent, then redesigned the demand-side platform with a team that grew from 5 to 27.</p>
-          <p class="early-stat">20–30% faster task time · 50% faster optimization</p>
-          <ul class="case-tags" aria-label="Topics"><li class="case-tag">Leadership</li><li class="case-tag">Prototyping</li><li class="case-tag">User testing</li></ul>
-          <a href="https://docs.google.com/presentation/d/1f5gOaLltBeiNwW-GsLuW943f9KhNNklyZCIIB6tLPsg" target="_blank" rel="noopener noreferrer" class="case-link">View case study &#8594;</a>
-        </div>
-      </article>
-      <article class="early-card" id="early-3" data-tags="Research|User testing|Content">
-        <div class="early-img"><img src="images/early-orchid.jpg" alt="Orchid VPN app store listing with five app screens" class="case-img" loading="lazy"></div>
-        <div class="early-body">
-          <p class="case-company">Orchid · 2018</p>
-          <h3 class="early-title">Research for a product before it existed</h3>
-          <p class="early-desc">Led research for a decentralized VPN ahead of launch: 75+ remote sessions in 7 countries that shaped onboarding and a wallet-backup flow that won its A/B test.</p>
-          <p class="early-stat">Task time 3:58 → 2:32 · 75+ sessions</p>
-          <ul class="case-tags" aria-label="Topics"><li class="case-tag">Research</li><li class="case-tag">User testing</li><li class="case-tag">Content</li></ul>
-          <a href="https://docs.google.com/presentation/d/1SkdZyp5RTIJWVH1XfwHUSdiGkD9M5XkcgEb03i8BNjc" target="_blank" rel="noopener noreferrer" class="case-link">View case study &#8594;</a>
+          <p class="case-company">More earlier work</p>
+          <ul class="early-links">
+            <li><a href="https://docs.google.com/presentation/d/1f5gOaLltBeiNwW-GsLuW943f9KhNNklyZCIIB6tLPsg" target="_blank" rel="noopener noreferrer">BrightRoll / Yahoo, 2015–2018: ad platform redesign through 2 acquisitions &#8594;</a></li>
+            <li><a href="https://docs.google.com/presentation/d/1SkdZyp5RTIJWVH1XfwHUSdiGkD9M5XkcgEb03i8BNjc" target="_blank" rel="noopener noreferrer">Orchid, 2018: research for a product before it existed &#8594;</a></li>
+          </ul>
         </div>
       </article>
       </div>
@@ -2072,17 +2074,13 @@
         <p class="r2-jo">Google · Remote</p>
 
         <div class="r2-stats">
-          <span class="r2-pill">1st GenAI from Google Cloud</span>
-          <span class="r2-pill">4x AI feature usage</span>
-          <span class="r2-pill">2,000+ AI-built apps</span>
           <span class="r2-pill">1,500 Gemini tasks/day</span>
           <span class="r2-pill">4x MAU growth</span>
-          <span class="r2-pill">95% satisfaction</span>
         </div>
 
         <ul>
           <li><strong>Led UX platform-wide</strong> for the multidisciplinary team (interaction, research, content) through 4x MAU growth and 40%+ sustained YoY growth; made UX a strategic partner to product and engineering. 2025 manager ratings 4.58–4.93 of 5; one report promoted to L6; team presented at Cloud NEXT and Google I/O.</li>
-          <li><strong>Led design for Gemini-powered app creation,</strong> the first generative AI feature shipped from Google Cloud: natural language to a functional app, with real-time schema editing from a conversational prompt. 2,000+ active AI-built apps, 80M Vertex AI tokens in a month, and 4x AI feature usage after a redesign that let people review and revise before editing (1,500 Gemini tasks/day, 95% positive satisfaction).</li>
+          <li><strong>Led design for Gemini-powered app creation:</strong> natural language to a functional app, with real-time schema editing from a conversational prompt. Worked with the team on the redesign that let people review and revise before editing. 80M Vertex AI tokens in a month.</li>
           <li><strong>Led UX for Chat Apps in Google Workspace</strong> (1,800+ monthly deployments) and AppSheet Database (38% lift in 28-day MAU); both won Cloud Tech Impact Awards.</li>
           <li><strong>Designed the conversational experience</strong> as it moved from rule-based dialogue to LLM-powered tools: prompt architecture, intent taxonomy, response patterns, error recovery, and confirmation strategies merging conversational and visual editing in one surface.</li>
           <li><strong>Authored the Evolved Agents / Frontline Worker vision,</strong> a multimodal model where agents adapt their surface (voice, thin UI, rich UI) to context. Pitched to Cloud AI engineering and product VPs and added to the future roadmap.</li>
