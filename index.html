@@ -330,40 +330,45 @@
   .hero-stats {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 1px;
-    background: var(--rule);
-    border: 1px solid var(--rule);
-    border-radius: 14px;
-    overflow: hidden;
+    gap: 32px 40px;
     width: 100%;
-    max-width: 380px;
+    max-width: 400px;
     opacity: 0;
     animation: fadeUp 0.8s ease forwards 0.7s;
   }
 
   .stat {
-    text-align: center;
-    padding: 24px 16px;
-    background: white;
+    position: relative;
+    text-align: left;
+    padding-top: 18px;
+    border-top: 1px solid var(--rule);
+  }
+
+  .stat::before {
+    content: '';
+    position: absolute;
+    top: -1px;
+    left: 0;
+    width: 32px;
+    height: 2px;
+    background: var(--accent);
   }
 
   .stat-number {
     font-family: 'Outfit', sans-serif;
-    font-size: 2.4rem;
-    font-weight: 300;
-    letter-spacing: -0.02em;
+    font-size: 2.6rem;
+    font-weight: 400;
+    letter-spacing: -0.03em;
     color: var(--accent);
     line-height: 1;
-    margin-bottom: 8px;
+    margin-bottom: 10px;
   }
 
   .stat-label {
-    font-size: 0.72rem;
-    font-weight: 500;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+    font-size: 0.88rem;
+    font-weight: 400;
     color: var(--mid);
-    line-height: 1.4;
+    line-height: 1.45;
   }
 
   .case-studies {
@@ -1679,7 +1684,7 @@
           <circle cx="130" cy="130" r="127"/>
         </clipPath>
       </defs>
-      <image href="photo.jpg" x="0" y="0" width="260" height="260" clip-path="url(#organic-clip-m)" preserveAspectRatio="xMidYMid slice"/>
+      <image href="photo-hero.jpg" x="0" y="0" width="260" height="260" clip-path="url(#organic-clip-m)" preserveAspectRatio="xMidYMid slice"/>
       <circle cx="130" cy="130" r="127" fill="none" stroke="#1E5C3A" stroke-width="2.5"/>
     </svg>
   </div>
@@ -1705,7 +1710,7 @@
             <circle cx="130" cy="130" r="127"/>
           </clipPath>
         </defs>
-        <image href="photo.jpg" x="0" y="0" width="260" height="260" clip-path="url(#organic-clip)" preserveAspectRatio="xMidYMid slice"/>
+        <image href="photo-hero.jpg" x="0" y="0" width="260" height="260" clip-path="url(#organic-clip)" preserveAspectRatio="xMidYMid slice"/>
         <circle cx="130" cy="130" r="127" fill="none" stroke="#1E5C3A" stroke-width="2.5"/>
       </svg>
       </div>
