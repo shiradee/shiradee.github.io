@@ -87,6 +87,13 @@
   .shift.mine { background: var(--pale); }
   .shift.mine .to::after { content: "My idea"; margin-left: 10px; font-size: .66rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #fff; background: var(--accent); padding: 2px 8px; border-radius: 999px; vertical-align: 2px; }
 
+  .cast { list-style: none; margin: 32px 0 0 144px; padding: 0; max-width: 840px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .cast li { border: 1px solid var(--rule); border-radius: 12px; padding: 20px 12px 18px; text-align: center; background: var(--white); }
+  .cast img { width: 88px; height: 88px; border-radius: 50%; display: block; margin: 0 auto 12px; }
+  .cast .type { display: block; font-size: .66rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--light); }
+  .cast b { display: block; font-size: 1.15rem; font-weight: 600; color: var(--near-black); margin-top: 4px; }
+  .cast .prole { display: block; font-size: .9rem; color: var(--mid); margin-top: 2px; }
+  .cast .mode { display: block; font-size: .85rem; font-style: italic; color: var(--accent); margin-top: 6px; }
   figure { margin: 40px 0 0 144px; }
   figure img { width: 100%; border: 1px solid var(--rule); border-radius: 10px; cursor: zoom-in; }
   figcaption { font-size: .85rem; color: var(--light); font-style: italic; margin-top: 10px; max-width: 760px; }
@@ -138,13 +145,14 @@
     .hero { padding-top: 56px; padding-bottom: 48px; }
     .facts { grid-template-columns: 1fr 1fr; gap: 20px; }
     .stats { grid-template-columns: 1fr; }
+    .cast { grid-template-columns: 1fr 1fr; }
     .stat { padding: 22px 16px; border-left: 0; border-top: 1px solid var(--rule); }
     .stat:first-child { border-top: 0; }
     section.chapter { padding-top: 56px; }
     .chapter-head { grid-template-columns: 1fr; gap: 6px; }
     .num { font-size: 2rem; }
     .chapter h2 { font-size: 1.6rem; }
-    .body, .pull, .steps, .evidence, .shifts, figure, .pair, .role, .timeline, .proof { margin-left: 0; }
+    .body, .pull, .steps, .evidence, .shifts, .cast, figure, .pair, .role, .timeline, .proof { margin-left: 0; }
     .pull { font-size: 1.2rem; }
     .evidence, .pair, .role, .learned .cols { grid-template-columns: 1fr; }
     .shift { grid-template-columns: 1fr; gap: 2px; padding: 14px 16px; }
@@ -229,6 +237,12 @@
     <div class="body" style="margin-top:28px">
       <p>To make it tangible, I wrote a relatable scenario: a chaotic sneaker launch at <strong>Cymbal Superstore</strong>, a fictional big-box retailer. Same launch, same agent, four different persona scenarios.</p>
     </div>
+    <ul class="cast" aria-label="The four personas">
+      <li><img src="images/cast/shakira.png" alt="Shakira, marketing ops lead" width="88" height="88" loading="lazy"><span class="type">Knowledge worker</span><b>Shakira</b><span class="prole">Marketing ops lead</span><span class="mode">Desktop and agent surface</span></li>
+      <li><img src="images/cast/roni.png" alt="Roni, delivery driver" width="88" height="88" loading="lazy"><span class="type">Frontline worker</span><b>Roni</b><span class="prole">Delivery driver</span><span class="mode">Mobile, voice and AR</span></li>
+      <li><img src="images/cast/lee.png" alt="Lee, inventory specialist ii" width="88" height="88" loading="lazy"><span class="type">Frontline worker</span><b>Lee</b><span class="prole">Inventory specialist II</span><span class="mode">Concise visual guidance</span></li>
+      <li><img src="images/cast/malcolm.png" alt="Malcolm, inventory specialist i (new)" width="88" height="88" loading="lazy"><span class="type">Frontline worker</span><b>Malcolm</b><span class="prole">Inventory specialist I (new)</span><span class="mode">Training video and voice chat</span></li>
+    </ul>
     <figure>
       <img src="images/case2b.jpg" alt="Adaptive UI: a delivery driver's route update on mobile, as voice while driving, and on AR glasses at the store" loading="lazy">
       <figcaption>Roni, delivery driver: Route updates are multimodal; from phone and tablet, to in-car voice interaction, to AR glasses at the store.</figcaption>
