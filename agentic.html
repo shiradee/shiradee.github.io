@@ -50,6 +50,14 @@
   .stats { display: grid; grid-template-columns: repeat(3, 1fr); background: var(--bg-section); border-bottom: 1px solid var(--rule); }
   .stat { padding: 36px 60px; border-left: 1px solid var(--rule); }
   .stat:first-child { border-left: 0; }
+  .tryit { max-width: 1120px; margin: 36px auto 0; padding: 0 24px; }
+  .tryit a { display: flex; align-items: center; gap: 22px; padding: 22px 26px; border-radius: 16px; background: var(--accent); color: #fff; text-decoration: none; }
+  .tryit a:hover { background: var(--accent-light); }
+  .tryit .tag { flex: none; font-size: .66rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; background: rgba(255,255,255,.18); padding: 4px 10px; border-radius: 999px; }
+  .tryit p { margin: 0; flex: 1; font-size: 1.02rem; line-height: 1.5; }
+  .tryit p b { display: block; font-size: 1.2rem; font-weight: 600; }
+  .tryit .go { flex: none; font-weight: 600; white-space: nowrap; }
+  @media (max-width: 720px) { .tryit a { flex-direction: column; align-items: flex-start; gap: 10px; } }
   .stat b { display: block; font-size: 2.2rem; font-weight: 300; color: var(--accent); line-height: 1.1; }
   .stat span { font-size: .85rem; color: var(--mid); }
 
@@ -194,6 +202,14 @@
   <div class="stat" role="listitem"><b>Future roadmap</b><span>added by Google Cloud&rsquo;s Eng &amp; Product VPs</span></div>
   <div class="stat" role="listitem"><b>Pilot</b><span>blueprint concept green-lit by senior leadership</span></div>
 </div>
+
+<aside class="tryit" aria-label="Working prototype">
+  <a href="/peri/" target="_blank" rel="noopener">
+    <span class="tag">New &middot; working prototype</span>
+    <p><b>See it working: Peri</b>I rebuilt this vision as a working multimodal agent. Follow a MegaStore associate&rsquo;s fix to 40 stores in 6 days, across a handheld, kiosk, truck screen, AR glasses and HQ desktop.</p>
+    <span class="go">Try the demo &rarr;</span>
+  </a>
+</aside>
 
 <main>
 
