@@ -122,6 +122,7 @@ a{color:var(--acc);text-decoration:none}a:hover{color:#123D26}.card{transition:t
 .wrap{max-width:1200px;margin:0 auto;padding:0 40px}
 @media (max-width:760px){.wrap{padding:0 20px}}
 img{max-width:100%}
+@media (max-width:760px){nav[aria-label="Main"]{flex-wrap:nowrap!important;gap:22px!important;overflow-x:auto;width:100%;font-size:14.5px!important;scrollbar-width:none;-webkit-overflow-scrolling:touch}nav[aria-label="Main"]::-webkit-scrollbar{display:none}nav[aria-label="Main"] a{white-space:nowrap}[style*="padding-top: 112px"]{padding-top:72px!important}[style*="padding-bottom: 112px"]{padding-bottom:72px!important}section[aria-label="Results"] .wrap{grid-template-columns:1fr 1fr!important;gap:12px!important}}
 </style>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -139,12 +140,12 @@ img{max-width:100%}
       <a href="#builds" style="color: var(--mid)">Builds</a>
       <a href="#experience" style="color: var(--mid)">Experience</a>
       <a href="#speaking" style="color: var(--mid)">Speaking</a>
-      <a href="#contact" style="color: var(--acc); font-weight: 600">Contact</a>
+      <a href="#contact" style="color: var(--mid)">Contact</a>
     </nav>
   </div>
 </header>
 
-<section id="top" class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 56px; padding-top: 88px; padding-bottom: 72px">
+<section id="top" class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 56px; padding-top: 88px; padding-bottom: 56px">
   <div style="flex: 999 1 560px; min-width: 0">
     <p style="margin: 0 0 22px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--acc)">UX Director · AI product strategy · San Diego &amp; remote</p>
     <h1 style="margin: 0 0 4px; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 650; letter-spacing: -0.025em; font-size: clamp(42px, 5vw, 68px); line-height: 1.04; letter-spacing: -0.035em">I turn ambiguity into <span style="color: var(--acc)">shipped</span> AI products.</h1>
@@ -163,7 +164,7 @@ img{max-width:100%}
   </div>
 </section>
 
-<section aria-label="Results" style="padding-top: 24px">
+<section aria-label="Results" style="padding-top: 0">
   <div class="wrap" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px">
     <div style="padding: 22px 24px; background: var(--band); border-radius: 14px"><b style="display: block; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 650; letter-spacing: -0.025em; font-size: 40px; line-height: 1; color: var(--acc)">1st</b><span style="font-size: 14.5px; color: var(--mid)">generative AI feature shipped from Google Cloud</span></div>
     <div style="padding: 22px 24px; background: var(--band); border-radius: 14px"><b style="display: block; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 650; letter-spacing: -0.025em; font-size: 40px; line-height: 1; color: var(--acc)">4x</b><span style="font-size: 14.5px; color: var(--mid)">monthly users while I led AppSheet UX</span></div>
@@ -172,8 +173,8 @@ img{max-width:100%}
   </div>
 </section>
 
-<section aria-labelledby="how" class="wrap" style="padding-top: 96px; padding-bottom: 40px">
-  <h2 id="how" style="margin: 0 0 40px; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 650; letter-spacing: -0.025em; font-size: clamp(30px, 3vw, 40px); line-height: 1.08; max-width: 760px">How I work</h2>
+<section aria-labelledby="how" class="wrap" style="padding-top: 112px">
+  <h2 id="how" style="margin: 0 0 32px; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 650; letter-spacing: -0.025em; font-size: clamp(30px, 3vw, 40px); line-height: 1.08; max-width: 760px">How I work</h2>
   <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px">
     <div style="display: flex; flex-direction: column; gap: 12px; background: var(--band); border-radius: 16px; padding: 30px; color: var(--ink);">
       <span style="font-size: 13px; font-weight: 700; color: var(--acc)">01</span>
@@ -193,8 +194,8 @@ img{max-width:100%}
   </div>
 </section>
 
-<section id="work" aria-labelledby="wh" class="wrap" style="padding-top: 72px; padding-bottom: 40px">
-  <h2 id="wh" style="margin: 0 0 28px; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 650; letter-spacing: -0.025em; font-size: clamp(30px, 3vw, 40px)">Case studies</h2>
+<section id="work" aria-labelledby="wh" class="wrap" style="padding-top: 112px">
+  <h2 id="wh" style="margin: 0 0 32px; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 650; letter-spacing: -0.025em; font-size: clamp(30px, 3vw, 40px)">Case studies</h2>
   <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px">
     <a class="card" href="/agentic.html" style="display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--cardline); box-shadow: 0 1px 2px rgba(17,20,18,0.04), 0 8px 24px rgba(17,20,18,0.05); border-radius: 16px; overflow: hidden; color: var(--ink)">
       <img src="/images/case2a.jpg" alt="" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block">
@@ -229,8 +230,8 @@ img{max-width:100%}
   </div>
 </section>
 
-<section id="builds" aria-labelledby="exh" class="wrap" style="padding-top: 72px; padding-bottom: 40px">
-  <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 28px">
+<section id="builds" aria-labelledby="exh" class="wrap" style="padding-top: 112px">
+  <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 32px">
     <h2 id="exh" style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 650; letter-spacing: -0.025em; font-size: clamp(30px, 3vw, 40px)">Recent builds</h2>
     <a href="/builds.html" style="font-weight: 600; color: var(--acc)">See all builds →</a>
   </div>
@@ -257,8 +258,8 @@ img{max-width:100%}
   </div>
 </section>
 
-<section id="experience" aria-labelledby="exph" class="wrap" style="padding-top: 72px; padding-bottom: 40px">
-  <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 24px">
+<section id="experience" aria-labelledby="exph" class="wrap" style="padding-top: 112px">
+  <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 32px">
     <h2 id="exph" style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 650; letter-spacing: -0.025em; font-size: clamp(30px, 3vw, 40px)">Experience</h2>
     <a href="/Shira_Kates_Resume.pdf" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 999px; border: 1px solid var(--ink); color: var(--ink); font-weight: 600" target="_blank" rel="noopener">Download resume ↗</a>
   </div>
@@ -273,8 +274,8 @@ img{max-width:100%}
   <p style="margin: 22px 0 0; font-size: 15px; color: var(--mid)"><b style="color: var(--ink); font-weight: 700">MBA, Design Strategy</b> · Hudson Institute Executive Coaching Certification</p>
 </section>
 
-<section id="speaking" aria-labelledby="sph" class="wrap" style="padding-top: 72px; padding-bottom: 96px">
-  <h2 id="sph" style="margin: 0 0 24px; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 650; letter-spacing: -0.025em; font-size: clamp(30px, 3vw, 40px)">Speaking</h2>
+<section id="speaking" aria-labelledby="sph" class="wrap" style="padding-top: 112px; padding-bottom: 112px">
+  <h2 id="sph" style="margin: 0 0 32px; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 650; letter-spacing: -0.025em; font-size: clamp(30px, 3vw, 40px)">Speaking</h2>
   <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); border-top: 1px solid var(--line)">
     <div style="padding: 20px 20px 20px 0; border-bottom: 1px solid var(--line)"><span style="font-size: 13px; color: var(--muted)">Podcast · 2026</span><b style="display: block; font-size: 17px; margin-top: 4px">Bot Boundaries, EP 40</b><span style="font-size: 14.5px; color: var(--mid)">How product teams actually use AI</span></div>
     <div style="padding: 20px 20px 20px 0; border-bottom: 1px solid var(--line)"><span style="font-size: 13px; color: var(--muted)">Panel · Sept 2026 · SDXD</span><b style="display: block; font-size: 17px; margin-top: 4px">Prototyping in the AI Era</b><span style="font-size: 14.5px; color: var(--mid)">Cheap prototypes demand sharper judgment</span></div>

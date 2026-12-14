@@ -11,10 +11,11 @@
 <style>
 body{margin:0}
 a{color:#1E5C3A;text-decoration:none}a:hover{color:#123D26}.card{transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease}.card:hover{transform:translateY(-3px);border-color:#B9CDBF!important;box-shadow:0 2px 4px rgba(17,20,18,.05),0 14px 32px rgba(17,20,18,.10)!important}.arr{display:inline-block;transition:transform .15s ease}.card:hover .arr{transform:translateX(3px)}.cta{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;margin-top:6px;min-height:40px;padding:0 18px;border-radius:999px;border:1.5px solid var(--acc,#1E5C3A);color:var(--acc,#1E5C3A);font-size:15px;font-weight:600;white-space:nowrap;transition:background .15s ease,color .15s ease}.card:hover .cta{background:var(--acc,#1E5C3A);color:#fff}@media (prefers-reduced-motion:reduce){.card,.arr,.cta{transition:none}.card:hover{transform:none}.card:hover .arr{transform:none}}
-.wrap{max-width:1040px;margin:0 auto;padding:0 40px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 40px}
 .read{max-width:720px}
 @media (max-width:760px){.wrap{padding:0 20px}}
 img{max-width:100%}
+@media (max-width:760px){nav[aria-label="Main"]{flex-wrap:nowrap!important;gap:22px!important;overflow-x:auto;width:100%;font-size:14.5px!important;scrollbar-width:none;-webkit-overflow-scrolling:touch}nav[aria-label="Main"]::-webkit-scrollbar{display:none}nav[aria-label="Main"] a{white-space:nowrap}[style*="padding-top: 112px"]{padding-top:72px!important}[style*="padding-bottom: 112px"]{padding-bottom:72px!important}section[aria-label="Results"] .wrap{grid-template-columns:1fr 1fr!important;gap:12px!important}}
 </style>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -32,12 +33,12 @@ img{max-width:100%}
       <a href="/builds.html" style="color: #454B46">Builds</a>
       <a href="/#experience" style="color: #454B46">Experience</a>
       <a href="/#speaking" style="color: #454B46">Speaking</a>
-      <a href="#contact" style="color: #1E5C3A; font-weight: 600">Contact</a>
+      <a href="#contact" style="color: #454B46">Contact</a>
     </nav>
   </div>
 </header>
 
-<section class="wrap" style="padding-top: 64px; padding-bottom: 40px">
+<section class="wrap" style="padding-top: 64px; padding-bottom: 32px">
   <a href="/#work" style="font-size: 14px; font-weight: 600">← All case studies</a>
   <p style="margin: 28px 0 14px; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #1E5C3A">Case study · Course Hero + Google AppSheet · 2021–2026</p>
   <h1 style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 650; letter-spacing: -0.035em; font-size: clamp(38px, 4.6vw, 58px); line-height: 1.06; max-width: 860px">AI voice, guardrails and error recovery</h1>
@@ -74,7 +75,7 @@ img{max-width:100%}
     <p style="margin: 0 0 14px; font-size: 17px; color: #2E332F">Course Hero chose transparency: AI first, clearly labeled, with handoff to human tutors as a feature, not a fallback. It&#39;s how most of the industry works now.</p>
     <p style="margin: 0; font-size: 17px; color: #2E332F">I also designed who the AI would be: its persona, behavior principles and patterns for hard moments, like incomplete screenshots, academic integrity and frustration. Its answers were grounded with retrieval-augmented generation (RAG), drawing on course material, Course Hero&#39;s study documents and its library of tutor answers, so it explained instead of guessing.</p>
   </div>
-  <blockquote style="margin: 28px 0 0; padding: 24px 28px; border-radius: 16px; background: #F3F5F2; max-width: 860px">
+  <blockquote style="margin: 28px 0 0; padding: 24px 28px; border-radius: 16px; background: #F3F5F2; max-width: 720px; box-sizing: border-box">
     <p style="margin: 0; font-size: 18px; line-height: 1.55">&#8220;A generous expert who helps students get unstuck and keep learning. Somewhere between the classmate who always seems to understand the material and the tutor who knows how to explain it.&#8221;</p>
     <footer style="margin-top: 10px; font-size: 14px; color: #626963">The Homework Helper persona I wrote · Capable, not showy. Friendly, not chummy.</footer>
   </blockquote>
@@ -103,7 +104,7 @@ img{max-width:100%}
   </div>
   <a class="card" href="/peri/" style="margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 20px 28px; padding: 28px 32px; border-radius: 20px; background: #F6F8F5; border: 1px solid #E6EAE4; box-shadow: 0 1px 2px rgba(17,20,18,0.04), 0 8px 24px rgba(17,20,18,0.05); color: #111412" target="_blank" rel="noopener">
     <img src="/images/mascot-peri.png" alt="" style="width: 56px; height: 56px; flex: none">
-    <span style="flex: 1 1 380px; min-width: 0"><b style="display: block; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 650; letter-spacing: -0.02em; font-size: 24px; line-height: 1.2">See the method working: Peri</b><span style="display: block; margin-top: 6px; font-size: 16px; color: #CFC8BC">A multimodal agent I built with Claude. Chat, voice and AR, with policy checks and HITL approvals.</span></span>
+    <span style="flex: 1 1 380px; min-width: 0"><b style="display: block; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 650; letter-spacing: -0.02em; font-size: 24px; line-height: 1.2">See the method working: Peri</b><span style="display: block; margin-top: 6px; font-size: 16px; color: #454B46">A multimodal agent I built with Claude. Chat, voice and AR, with policy checks and HITL approvals.</span></span>
     <span class="cta">Try it <span class="arr">↗</span></span>
   </a>
 </section>
