@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 body{margin:0}
-a{color:#1E5C3A;text-decoration:none}a:hover{color:#123D26}
+a{color:#1E5C3A;text-decoration:none}a:hover{color:#123D26}.card{transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease}.card:hover{transform:translateY(-3px);border-color:#B9CDBF!important;box-shadow:0 2px 4px rgba(17,20,18,.05),0 14px 32px rgba(17,20,18,.10)!important}.arr{display:inline-block;transition:transform .15s ease}.card:hover .arr{transform:translateX(3px)}.cta{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;margin-top:6px;min-height:40px;padding:0 18px;border-radius:999px;border:1.5px solid var(--acc,#1E5C3A);color:var(--acc,#1E5C3A);font-size:15px;font-weight:600;white-space:nowrap;transition:background .15s ease,color .15s ease}.card:hover .cta{background:var(--acc,#1E5C3A);color:#fff}@media (prefers-reduced-motion:reduce){.card,.arr,.cta{transition:none}.card:hover{transform:none}.card:hover .arr{transform:none}}
 .wrap{max-width:1040px;margin:0 auto;padding:0 40px}
 .read{max-width:720px}
 @media (max-width:760px){.wrap{padding:0 20px}}
@@ -120,9 +120,9 @@ img{max-width:100%}
     <p style="margin: 0 0 14px; font-size: 17px; color: #2E332F"><b>What worked:</b> co-creating with product and engineering, so they championed what they helped shape, and testing with real customers before roadmap planning.</p>
     <p style="margin: 0; font-size: 17px; color: #2E332F"><b>What I&#39;d do differently:</b> tie vision concepts to OKRs from day one, and protect experience quality on the features we did ship.</p>
   </div>
-  <a href="/conversational.html" style="margin-top: 48px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 24px 28px; border-radius: 18px; background: #F6F8F5; border: 1px solid #E6EAE4; color: #111412">
+  <a class="card" href="/conversational.html" style="margin-top: 48px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 24px 28px; border-radius: 18px; background: #F6F8F5; border: 1px solid #E6EAE4; color: #111412">
     <span><span style="display: block; font-size: 13px; font-weight: 600; color: #626963">Next case study</span><b style="font-size: 20px">AI voice, guardrails and error recovery</b></span>
-    <span style="font-weight: 600; color: #1E5C3A">Read it →</span>
+    <span class="cta">See case study <span class="arr">→</span></span>
   </a>
 </section>
 
@@ -134,7 +134,7 @@ img{max-width:100%}
     </div>
     <div style="display: flex; flex-wrap: wrap; gap: 12px">
       <a href="#contact" class="js-email" data-u="shiradee" data-d="gmail.com" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; background: #F4F1EA; color: #1E5C3A; font-weight: 600">Email me</a>
-      <a href="https://www.linkedin.com/in/shirakates" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 999px; border: 1px solid rgba(244,241,234,0.5); color: #F4F1EA; font-weight: 600" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.linkedin.com/in/shirakates" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 999px; border: 1px solid rgba(244,241,234,0.5); color: #F4F1EA; font-weight: 600" target="_blank" rel="noopener">LinkedIn ↗</a>
     </div>
   </div>
 </footer>

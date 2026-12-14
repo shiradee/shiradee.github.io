@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 body{margin:0}
-a{color:#1E5C3A;text-decoration:none}a:hover{color:#123D26}
+a{color:#1E5C3A;text-decoration:none}a:hover{color:#123D26}.card{transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease}.card:hover{transform:translateY(-3px);border-color:#B9CDBF!important;box-shadow:0 2px 4px rgba(17,20,18,.05),0 14px 32px rgba(17,20,18,.10)!important}.arr{display:inline-block;transition:transform .15s ease}.card:hover .arr{transform:translateX(3px)}.cta{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;margin-top:6px;min-height:40px;padding:0 18px;border-radius:999px;border:1.5px solid var(--acc,#1E5C3A);color:var(--acc,#1E5C3A);font-size:15px;font-weight:600;white-space:nowrap;transition:background .15s ease,color .15s ease}.card:hover .cta{background:var(--acc,#1E5C3A);color:#fff}@media (prefers-reduced-motion:reduce){.card,.arr,.cta{transition:none}.card:hover{transform:none}.card:hover .arr{transform:none}}
 .wrap{max-width:1040px;margin:0 auto;padding:0 40px}
 .read{max-width:720px}
 @media (max-width:760px){.wrap{padding:0 20px}}
@@ -101,10 +101,10 @@ img{max-width:100%}
     <figure style="margin: 0"><img src="/images/work-conv-hybrid.jpg" alt="A sourcing request handled with a structured form inside chat on mobile and a step tracker on web" style="width: 100%; border-radius: 14px; display: block"><figcaption style="margin-top: 8px; font-size: 14px; color: #626963">A form appears right in the conversation, with progress tracked visually.</figcaption></figure>
     <figure style="margin: 0"><img src="/images/work-conv-guardrails.jpg" alt="A user reshapes their flow while required organization steps stay locked" style="width: 100%; border-radius: 14px; display: block"><figcaption style="margin-top: 8px; font-size: 14px; color: #626963">Users reshape their flow; the agent enforces required steps.</figcaption></figure>
   </div>
-  <a href="/peri/" style="margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 20px 28px; padding: 28px 32px; border-radius: 20px; background: #16130F; color: #F4F1EA" target="_blank" rel="noopener">
+  <a class="card" href="/peri/" style="margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 20px 28px; padding: 28px 32px; border-radius: 20px; background: #F6F8F5; border: 1px solid #E6EAE4; box-shadow: 0 1px 2px rgba(17,20,18,0.04), 0 8px 24px rgba(17,20,18,0.05); color: #111412" target="_blank" rel="noopener">
     <img src="/images/mascot-peri.png" alt="" style="width: 56px; height: 56px; flex: none">
     <span style="flex: 1 1 380px; min-width: 0"><b style="display: block; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 650; letter-spacing: -0.02em; font-size: 24px; line-height: 1.2">See the method working: Peri</b><span style="display: block; margin-top: 6px; font-size: 16px; color: #CFC8BC">A multimodal agent I built with Claude. Chat, voice and AR, with policy checks and HITL approvals.</span></span>
-    <span style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; background: #FFFFFF; color: #16130F; font-weight: 600; white-space: nowrap">Try the demo ↗</span>
+    <span class="cta">Try it <span class="arr">↗</span></span>
   </a>
 </section>
 
@@ -115,9 +115,9 @@ img{max-width:100%}
     <p style="margin: 0 0 14px; font-size: 17px; color: #2E332F"><b>What&#39;s held up:</b> be transparent about AI, and let people review and edit AI output before committing. Both earn trust and increase use.</p>
     <p style="margin: 0; font-size: 17px; color: #2E332F"><b>Where it&#39;s going:</b> designers are moving from writing every response to directing how agents think and behave. The best experiences will blend conversation and UI, and rules and evaluation will matter as much as visuals.</p>
   </div>
-  <a href="/agentic.html" style="margin-top: 48px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 24px 28px; border-radius: 18px; background: #F6F8F5; border: 1px solid #E6EAE4; color: #111412">
+  <a class="card" href="/agentic.html" style="margin-top: 48px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 24px 28px; border-radius: 18px; background: #F6F8F5; border: 1px solid #E6EAE4; color: #111412">
     <span><span style="display: block; font-size: 13px; font-weight: 600; color: #626963">Next case study</span><b style="font-size: 20px">Agentic AI for a billion frontline workers</b></span>
-    <span style="font-weight: 600; color: #1E5C3A">Read it →</span>
+    <span class="cta">See case study <span class="arr">→</span></span>
   </a>
 </section>
 
@@ -129,7 +129,7 @@ img{max-width:100%}
     </div>
     <div style="display: flex; flex-wrap: wrap; gap: 12px">
       <a href="#contact" class="js-email" data-u="shiradee" data-d="gmail.com" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; background: #F4F1EA; color: #1E5C3A; font-weight: 600">Email me</a>
-      <a href="https://www.linkedin.com/in/shirakates" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 999px; border: 1px solid rgba(244,241,234,0.5); color: #F4F1EA; font-weight: 600" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.linkedin.com/in/shirakates" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 999px; border: 1px solid rgba(244,241,234,0.5); color: #F4F1EA; font-weight: 600" target="_blank" rel="noopener">LinkedIn ↗</a>
     </div>
   </div>
 </footer>

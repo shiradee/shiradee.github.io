@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 body{margin:0}
-a{color:#1E5C3A;text-decoration:none}a:hover{color:#123D26}
+a{color:#1E5C3A;text-decoration:none}a:hover{color:#123D26}.card{transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease}.card:hover{transform:translateY(-3px);border-color:#B9CDBF!important;box-shadow:0 2px 4px rgba(17,20,18,.05),0 14px 32px rgba(17,20,18,.10)!important}.arr{display:inline-block;transition:transform .15s ease}.card:hover .arr{transform:translateX(3px)}.cta{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;margin-top:6px;min-height:40px;padding:0 18px;border-radius:999px;border:1.5px solid var(--acc,#1E5C3A);color:var(--acc,#1E5C3A);font-size:15px;font-weight:600;white-space:nowrap;transition:background .15s ease,color .15s ease}.card:hover .cta{background:var(--acc,#1E5C3A);color:#fff}@media (prefers-reduced-motion:reduce){.card,.arr,.cta{transition:none}.card:hover{transform:none}.card:hover .arr{transform:none}}
 .wrap{max-width:1040px;margin:0 auto;padding:0 40px}
 .read{max-width:720px}
 @media (max-width:760px){.wrap{padding:0 20px}}
@@ -47,10 +47,10 @@ img{max-width:100%}
     <div><dt style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #626963">Team</dt><dd style="margin: 6px 0 0; font-size: 15.5px">My UX team, product management, two engineers</dd></div>
     <div><dt style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #626963">Outcome</dt><dd style="margin: 6px 0 0; font-size: 15.5px">Added to the future roadmap; blueprint concept piloted</dd></div>
   </dl>
-  <a href="/peri/" style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 20px 28px; padding: 28px 32px; border-radius: 20px; background: #16130F; color: #F4F1EA" target="_blank" rel="noopener">
+  <a class="card" href="/peri/" style="margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 20px 28px; padding: 28px 32px; border-radius: 20px; background: #F6F8F5; border: 1px solid #E6EAE4; box-shadow: 0 1px 2px rgba(17,20,18,0.04), 0 8px 24px rgba(17,20,18,0.05); color: #111412" target="_blank" rel="noopener">
     <img src="/images/mascot-peri.png" alt="" style="width: 56px; height: 56px; flex: none">
-    <span style="flex: 1 1 380px; min-width: 0"><b style="display: block; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 650; letter-spacing: -0.02em; font-size: 24px; line-height: 1.2">See it working: Peri</b><span style="display: block; margin-top: 6px; font-size: 16px; color: #CFC8BC">I later rebuilt this vision as a working multimodal agent you can try.</span></span>
-    <span style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; background: #FFFFFF; color: #16130F; font-weight: 600; white-space: nowrap">Try the demo ↗</span>
+    <span style="flex: 1 1 380px; min-width: 0"><b style="display: block; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 650; letter-spacing: -0.02em; font-size: 24px; line-height: 1.2">See it working: Peri</b><span style="display: block; margin-top: 6px; font-size: 16px; color: #454B46">I later rebuilt this vision as a working multimodal agent you can try.</span></span>
+    <span class="cta">Try it <span class="arr">↗</span></span>
   </a>
 </section>
 
@@ -129,8 +129,8 @@ img{max-width:100%}
   </div>
   <h3 style="margin: 40px 0 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 650; letter-spacing: -0.02em; font-size: 22px; line-height: 1.25">Then the market caught up</h3>
   <div style="margin-top: 16px; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px">
-    <a href="https://www.intelligentcio.com/north-america/2025/08/11/walmart-brings-ai-to-retail-frontline-with-new-tools-for-1-5-million-associates/" style="display: block; border: 1px solid #E6EAE4; border-radius: 14px; padding: 18px 20px; color: #111412" target="_blank" rel="noopener"><span style="font-size: 13px; color: #626963">Aug 2025 · Walmart</span><span style="display: block; font-size: 15.5px; margin-top: 4px">AI tools for 1.5 million store associates, including AR-guided picking and step-by-step guidance. ↗</span></a>
-    <a href="https://www.infotech.com/research/harness-ai-agents-in-retail-to-unlock-frontline-store-productivity" style="display: block; border: 1px solid #E6EAE4; border-radius: 14px; padding: 18px 20px; color: #111412" target="_blank" rel="noopener"><span style="font-size: 13px; color: #626963">Sept 2026 · Info-Tech Research Group</span><span style="display: block; font-size: 15.5px; margin-top: 4px">Analysts still call the store floor retail AI&#39;s missed opportunity. ↗</span></a>
+    <a class="card" href="https://www.intelligentcio.com/north-america/2025/08/11/walmart-brings-ai-to-retail-frontline-with-new-tools-for-1-5-million-associates/" style="display: block; border: 1px solid #E6EAE4; border-radius: 14px; padding: 18px 20px; color: #111412" target="_blank" rel="noopener"><span style="font-size: 13px; color: #626963">Aug 2025 · Walmart</span><span style="display: block; font-size: 15.5px; margin-top: 4px">AI tools for 1.5 million store associates, including AR-guided picking and step-by-step guidance. ↗</span></a>
+    <a class="card" href="https://www.infotech.com/research/harness-ai-agents-in-retail-to-unlock-frontline-store-productivity" style="display: block; border: 1px solid #E6EAE4; border-radius: 14px; padding: 18px 20px; color: #111412" target="_blank" rel="noopener"><span style="font-size: 13px; color: #626963">Sept 2026 · Info-Tech Research Group</span><span style="display: block; font-size: 15.5px; margin-top: 4px">Analysts still call the store floor retail AI&#39;s missed opportunity. ↗</span></a>
   </div>
 </section>
 
@@ -139,11 +139,11 @@ img{max-width:100%}
     <p style="margin: 0; font-size: 13px; font-weight: 700; color: #1E5C3A">05 · What I learned</p>
     <h2 id="c5" style="margin: 8px 0 16px; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 650; letter-spacing: -0.025em; font-size: 32px; line-height: 1.15">User-first and prototype fast</h2>
     <p style="margin: 0 0 14px; font-size: 17px; color: #2E332F"><b>What worked:</b> building the research case before asking for resources, and leading with the user, not the technology. Democratized authoring resonated immediately.</p>
-    <p style="margin: 0; font-size: 17px; color: #2E332F"><b>What I&#39;d do differently:</b> secure an invested executive sponsor early, and get to a working prototype faster. That&#39;s why I built <a href="/peri/" style="color: #1E5C3A; font-weight: 600; text-decoration: underline" target="_blank" rel="noopener">Peri</a>.</p>
+    <p style="margin: 0; font-size: 17px; color: #2E332F"><b>What I&#39;d do differently:</b> secure an invested executive sponsor early, and get to a working prototype faster. That&#39;s why I built <a href="/peri/" style="color: #1E5C3A; font-weight: 600; text-decoration: underline" target="_blank" rel="noopener">Peri ↗</a>.</p>
   </div>
-  <a href="/appsheet.html" style="margin-top: 48px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 24px 28px; border-radius: 18px; background: #F6F8F5; border: 1px solid #E6EAE4; color: #111412">
+  <a class="card" href="/appsheet.html" style="margin-top: 48px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 24px 28px; border-radius: 18px; background: #F6F8F5; border: 1px solid #E6EAE4; color: #111412">
     <span><span style="display: block; font-size: 13px; font-weight: 600; color: #626963">Next case study</span><b style="font-size: 20px">Building a vision inside the ambiguity</b></span>
-    <span style="font-weight: 600; color: #1E5C3A">Read it →</span>
+    <span class="cta">See case study <span class="arr">→</span></span>
   </a>
 </section>
 
@@ -155,7 +155,7 @@ img{max-width:100%}
     </div>
     <div style="display: flex; flex-wrap: wrap; gap: 12px">
       <a href="#contact" class="js-email" data-u="shiradee" data-d="gmail.com" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; background: #F4F1EA; color: #1E5C3A; font-weight: 600">Email me</a>
-      <a href="https://www.linkedin.com/in/shirakates" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 999px; border: 1px solid rgba(244,241,234,0.5); color: #F4F1EA; font-weight: 600" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.linkedin.com/in/shirakates" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 999px; border: 1px solid rgba(244,241,234,0.5); color: #F4F1EA; font-weight: 600" target="_blank" rel="noopener">LinkedIn ↗</a>
     </div>
   </div>
 </footer>
